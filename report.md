@@ -340,3 +340,4 @@ content-length: 135
 Ответ ассистента:
 
 Клуб orbit встречается в аудитории Б-204
+<img width="2048" height="1223" alt="image%2820261222-001429%29" src="https://github.com/user-attachments/assets/c0011031-1cf8-422e-b039-1599b84efde7" />
